@@ -2,6 +2,8 @@
 
 A mobile/desktop app + embedded hardware project for the Spring 2026 UW Madison BME Design [Smart Walker](https://bmedesign.engr.wisc.edu/projects/s26/smart_walker) project. The Flutter app targets iOS, Android, macOS, and Windows x64 and connects via BLE to three sensor modules mounted on a walker — two ESP32 load cells (feet) and a Raspberry Pi + TI AWR1843 mmWave radar — to display live weight, distance, and walking speed data. Trials can be recorded per patient and exported as CSV.
 
+![device-shot](app/preview/device-shot.png)
+
 ## Features
 
 ### Live BLE Telemetry
